@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="../css/login.css" />
+</head>
+
+<body>
+  <main class="auth">
+    <section class="card" aria-label="Inicio de sesión">
+      <header class="card__header">
+        <h1 class="card__title">Iniciar sesión</h1>
+        <p class="card__subtitle">Accede a tu panel</p>
+      </header>
+
+      <form class="form" autocomplete="on">
+        <label class="field">
+          <span class="field__label">Correo</span>
+          <input class="field__input" type="email" name="email" placeholder="correo@ejemplo.com" required />
+        </label>
+
+        <label class="field">
+          <span class="field__label">Contraseña</span>
+          <input class="field__input" type="password" name="password" placeholder="••••••••" required />
+        </label>
+
+        <div class="row">
+          <label class="check">
+            <input type="checkbox" name="remember" />
+            <span>Recordarme</span>
+          </label>
+
+          <a class="link" href="#" aria-label="Recuperar contraseña">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button class="btn" type="submit">Entrar</button>
+
+        <p class="muted">
+          ¿No tienes cuenta?
+          <a class="link" href="./register.html">Crear cuenta</a>
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
