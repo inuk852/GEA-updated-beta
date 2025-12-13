@@ -1,13 +1,130 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>academia</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AcademiaFlow | Gestor Académico</title>
+  <link rel="stylesheet" href="./src/css/index.css" />
+</head>
+
+<body>
+  <header class="top">
+    <div class="top__inner">
+      <a class="brand" href="./index.html" aria-label="Ir al inicio">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span class="brand__text">AcademiaFlow</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación">
+        <a class="nav__link" href="#mision">Misión</a>
+        <a class="nav__link" href="#vision">Visión</a>
+      </nav>
+
+      <div class="top__actions">
+        <a class="btn btn--ghost" href="./src/pages/login.html">Entrar</a>
+      </div>
+
+      <button class="burger" aria-label="Abrir menú" aria-expanded="false" id="burgerBtn">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile" id="mobileMenu" hidden>
+      <a class="mobile__link" href="#mision">Misión</a>
+      <a class="mobile__link" href="#vision">Visión</a>
+      <div class="mobile__actions">
+        <a class="btn btn--ghost" href="./src/pages/login.html">Entrar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="pill">Gestor Académico de Estudiantes</p>
+
+        <h1 class="hero__title">
+          Organización y trazabilidad para la gestión académica.
+        </h1>
+
+        <p class="hero__text">
+          AcademiaFlow centraliza la información académica de estudiantes y cursos, facilitando el registro,
+          la consulta y el control operativo en una sola plataforma.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn" href="./src/pages/login.html">Ingresar al sistema</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mision">
+      <div class="section__head">
+        <h2 class="section__title">Misión</h2>
+        <p class="section__sub">
+          Brindar a instituciones educativas una plataforma clara y confiable para administrar estudiantes,
+          cursos y procesos académicos, mejorando la organización, el acceso a la información y la continuidad
+          del historial académico.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Centralización</h3>
+          <p class="card__text">
+            Unificar datos relevantes en un punto de consulta para reducir reprocesos y evitar pérdidas de información.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Control</h3>
+          <p class="card__text">
+            Facilitar el seguimiento operativo mediante registros consistentes y trazables.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Accesibilidad</h3>
+          <p class="card__text">
+            Diseñado para funcionar de forma fluida en escritorio y móvil, con una interfaz legible.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="vision">
+      <div class="section__head">
+        <h2 class="section__title">Visión</h2>
+        <p class="section__sub">
+          Consolidar AcademiaFlow como una herramienta institucional adaptable, capaz de crecer por módulos,
+          integrando reportes y flujos de trabajo según la necesidad de cada institución.
+        </p>
+      </div>
+
+      <div class="island">
+        <h3 class="island__title">Evolución por módulos</h3>
+        <p class="island__text">
+          El sistema está orientado a expandirse con funcionalidades complementarias (reportes, indicadores,
+          roles y permisos) sin comprometer la simplicidad del uso diario.
+        </p>
+
+        <div class="pill-row" aria-label="Principios de evolución">
+          <span class="pill2">Escalable</span>
+          <span class="pill2">Trazable</span>
+          <span class="pill2">Seguro</span>
+          <span class="pill2">Mantenible</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <p class="foot__muted">© <span id="year"></span> AcademiaFlow. Uso institucional.</p>
+      <a class="link" href="./src/pages/login.html">Login</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>
